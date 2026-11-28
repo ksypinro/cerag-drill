@@ -1,0 +1,4 @@
+version: 1
+build:
+  build: "python3 -m compileall -q mathx.py"
+  test: "python3 -m unittest discover -v -s tests -t ."
